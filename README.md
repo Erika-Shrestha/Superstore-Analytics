@@ -72,7 +72,7 @@ All data modeling, relationships, and calculations were done entirely within **P
 > **Insight:** Consumer segment drives over half of all sales (51.17%). Corporate at 30.37% is significant — B2B growth could be a high-value focus area given typically larger order sizes.
 
 **Category vs Sales Trend (Monthly)**
-- Sales and profit trend downward from November (~$0.4M) toward February (~$0.1M)
+- Sales and profit trend downward from November ~$0.4M toward February ~$0.1M
 - Peak sales occur in **November–December** (holiday season)
 - Lowest sales in **January–February** (post-holiday dip)
 
